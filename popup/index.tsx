@@ -199,7 +199,7 @@ function IndexPopup() {
   }, [])
 
   const handleViewUsage = useCallback((account: DisplaySiteData) => {
-    const logUrl = `${account.baseUrl}/log`
+    const logUrl = `${account.baseUrl}/console/log`
     chrome.tabs.create({ url: logUrl })
   }, [])
 
