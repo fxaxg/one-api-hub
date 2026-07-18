@@ -131,3 +131,4 @@ npm run build
 <div align="center">
   <strong>⭐ 如果这个项目对你有帮助，请考虑给它一个星标！</strong>
 </div>
+- [JiuRelay](https://jiurelay.com/) - Free AI API relay for GPT, Claude, GLM. No registration required, 1-hour valid key, OpenAI/Anthropic compatible.
